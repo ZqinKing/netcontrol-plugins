@@ -20,7 +20,7 @@ LOCK_ACQUIRED=0
 
 package_list() {
 	cat <<'EOF'
-luci-compat|26.298.29275~c84adb9|1|luci-compat_26.298.29275~c84adb9_all.ipk|57db365c4989a3ae5588d09a0ada055fd301a4b8b659c63ac819d9a1ce330685
+luci-compat|26.298.29275~c84adb9|1|luci-compat_26.298.29275.c84adb9_all.ipk|57db365c4989a3ae5588d09a0ada055fd301a4b8b659c63ac819d9a1ce330685
 easytier|2.7.0|0|easytier_2.7.0_aarch64_cortex-a53.ipk|7ccb51c922c7281010ff7f50dffa9197f29dde115f789c5656ff7c8cdc1f30f6
 luci-app-easytier|2.7.0-r1|0|luci-app-easytier_2.7.0-r1_all.ipk|ce7ec18d59e4ed7c5d52432851b03dbe114e290a51b1d89334a162a4d68c191d
 luci-i18n-easytier-zh-cn|2.7.0|0|luci-i18n-easytier-zh-cn_2.7.0_all.ipk|f885ae5b63b717b13a696f3b957982615077a98cc09b0f19df4ba75bf9a15846

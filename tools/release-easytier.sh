@@ -44,7 +44,7 @@ for entry in \
 	"0:$i18n_ipk"; do
 	skip="${entry%%:*}"
 	path="${entry#*:}"
-	base=$(basename "$path")
+	base=$(basename "$path" | tr '~' '.')
 	pkg=$(ipk_field "$path" Package)
 	ver=$(ipk_field "$path" Version)
 	sha=$(sha256sum "$path" | awk '{ print $1 }')
