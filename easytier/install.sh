@@ -80,7 +80,7 @@ download_file() {
 	while [ "$attempt" -le 3 ]; do
 		if command -v wget >/dev/null 2>&1; then
 			if wget --version 2>/dev/null | grep -qi 'GNU Wget'; then
-				wget -q "$@" -T 30 -t 1 -O "$dest" "$url" && return 0
+				wget -nv -4 "$@" --connect-timeout=15 --read-timeout=30 -t 1 -O "$dest" "$url" && return 0
 			else
 				wget -q "$@" -T 30 -O "$dest" "$url" && return 0
 			fi
@@ -90,6 +90,7 @@ download_file() {
 			die "neither wget nor uclient-fetch is available"
 		fi
 		rm -f "$dest"
+		[ "$attempt" -lt 3 ] && { log "download attempt $attempt/3 failed, retrying ..."; sleep 2; }
 		attempt=$((attempt + 1))
 	done
 	return 1
